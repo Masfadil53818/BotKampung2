@@ -1,0 +1,11 @@
+{
+  "jadwal": {
+    "hari": "Sabtu",
+    "waktu": "21:00",
+    "lokasi": "Pos RW"
+  },
+  "absen": {
+    "123456789012345678": "Hadir",
+    "987654321098765432": "Tidak Hadir"
+  }
+}
